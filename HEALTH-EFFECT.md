@@ -1,2 +1,2 @@
-# OBJETIVO GERAL
+# OBJETIVOS GERAIS
                                                           
