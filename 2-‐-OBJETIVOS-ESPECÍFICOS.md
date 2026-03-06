@@ -51,9 +51,9 @@ cancelado.
 
  Tipo: Funcional e Não Funcional.
 
- Atividade: 
+ Atividade: O sistema integra via iCalendar (feed .ics) e webhooks para eventos/lembretes.  
 
- Sistema:
+ Sistema: Integração API método GET e POST
 
  Resultado esperado: O administrador consegue autenticar em contas para sincronizar as agendas em contas da  Google e/ou Microsoft.
 ***
