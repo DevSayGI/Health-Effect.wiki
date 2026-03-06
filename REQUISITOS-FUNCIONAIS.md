@@ -24,8 +24,8 @@ Funcionalidade: Gerenciamento de perfis de idosos
 
 `**RF3 e RF4- Gestão de medicação com lembretes e confirmação de administração**`
 - Classificação: Funcional
-Origem (RdN3 e 4/Hdu3 e 4): "Como cuidador, quero ter um melhor controle sobre as medicações cadastradas"
-Descrição (ênfase no sistema): O sistema deve permitit cadastrar informações de medicamentos (nome,dose,frequência), gerar lembreter programados e uso de API para integração com sistemas de agendas e lembretes. O back-end mantém o histórico auditável; o front-end exibe notificações e histórico. O sistema também deve permitir upload, armazenamento seguro e compartilhamento de arquivos (PDF. IMAGENS) Vinculadas ao perfil do idoso, com controle de acesso por do cuidador. A API aceita uploads, o back-end armazena em repositório seguro e gera links com permissões.
+- Origem (RdN3 e 4/Hdu3 e 4): "Como cuidador, quero ter um melhor controle sobre as medicações cadastradas"
+- Descrição (ênfase no sistema): O sistema deve permitit cadastrar informações de medicamentos (nome,dose,frequência), gerar lembreter programados e uso de API para integração com sistemas de agendas e lembretes. O back-end mantém o histórico auditável; o front-end exibe notificações e histórico. O sistema também deve permitir upload, armazenamento seguro e compartilhamento de arquivos (PDF. IMAGENS) Vinculadas ao perfil do idoso, com controle de acesso por do cuidador. A API aceita uploads, o back-end armazena em repositório seguro e gera links com permissões.
 
 **Critério de aceitação (Gherkin):**
 Funcionalidade: Upload de exames
