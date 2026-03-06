@@ -1,4 +1,4 @@
- 1 - Perfil do paciente:
+ 1 - Perfil do paciente:`
 
   **Objetivo**
 
@@ -13,7 +13,7 @@
  Resultado esperado: Todas as informações do idoso ficam num só lugar, fáceis de atualizar e consultar.
 ***
 
-2 - Notificações e lembretes:
+`2 - Notificações e lembretes:`
 
  **Objetivo**
 
@@ -29,7 +29,7 @@ cancelado.
  Resultado esperado: Todos ficam informados rapidamente sobre o que mudou.
 ***
 
-3 - Sincronização cuidador + prestador:
+`3 - Sincronização cuidador + prestador:`
 
 **Objetivo**
 
