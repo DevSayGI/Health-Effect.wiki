@@ -19,6 +19,28 @@ Os familiares devem ter a opção de registrar quando o medicamento foi administ
 **Regra de Negócio 5 -- Registro de Consultas**
 As consultas realizadas ou agendadas para o idoso dever ser registradas para manter o histórico de acompanhamento médico organizado.
 
+**Regra de Negócio 6 -- Registro de Exames**
+
+Os exames realizados pelo idoso devem ser registrados para manter o histórico de acompanhamento médico atualizado.
+
+**Regra de Negócio 7 -- Acesso às informações**
+
+As informações relacionadas à saúde do idoso devem ser acessadas apenas por familiares autorizados.
+
+**Regra de Negócio 8 -- Atualização das Informações**
+
+As informações relacionadas ao cuidado do idoso (medicamentos, consultas e exames) devem ser atualizadas sempre que houver alguma alteração.
+
+**Regra de Negócio 9 -- Organização e compromisso relacionados à saúde**
+
+Medicamentos, consultas e exames devem ser organizados de forma que permitam o acompanhamento adequado da saúde do idoso.
+
+**Regra de Negócio 10 -- Cumprimento do tratamento**
+
+Os responsáveis pelo cuidado do idoso devem garantir que o tratamento seja seguido corretamente.
+
+
+
 
 
 
