@@ -1,6 +1,6 @@
-1 - Perfil do paciente:
+## 1 - Perfil do paciente:
 
-###  Objetivo
+  **Objetivo**
  Mostrar dados como nome, tipo de perfil do paciente (CID), consultas realizadas/ agendadas e exames.
  Tipo: Funcional.
  Requisitos: Permitir a administração de dados do paciente assim como o compartilhamento de informações cruciais.
