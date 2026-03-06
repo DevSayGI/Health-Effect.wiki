@@ -43,6 +43,7 @@ Funcionalidade: Upload de exames
 - Classificação: Funcional
 - Origem (RdN 5 / HdU 5): "Como prestador, quero visualizar agendamentos e enviar resultados"
 - Descrição (ênfase no sistema): O sistema deve oferecer um front-end de gestão para prestadores, permitindo visualizar agendamentos, confirmar atendimentos e publicar resultados vinculados ao perfil do paciente. A API expõe endpoints autenticados para integração com sistemas de gestão do prestador.
+
 **Critério de aceitação (Gherkin):**
 Funcionalidade: Painel de prestadores
   Cenário: Prestador confirma atendimento e publica resultado (PDF/IMAGEM);
