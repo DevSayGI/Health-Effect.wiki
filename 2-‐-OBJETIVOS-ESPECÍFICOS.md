@@ -40,6 +40,15 @@
  Sistema:
  Resultado esperado: O administrador consegue autenticar em contas para sincronizar as agendas em contas da  Google e/ou Microsoft.
 
+` 5 - Perfil do prestador:`
+
+**Objetivo**
+
+ Disponibilizar um painel para prestadores (clínicas/labs) visualizarem sua agenda, confirmarem atendimentos e publicarem resultados vinculados ao                   paciente.
+ Tipo: Funcional.
+ Requisitos: Frontend/layout informativo +  
+ Sistema:
+ Resultado esperado: Os prestadores visualizem/confirmem atendimentos e publiquem resultados.
 
 
  
