@@ -20,7 +20,7 @@
  Resultado esperado:
 ***
 
-## 3 - Sincronização cuidador + prestador:
+`3 - Sincronização cuidador + prestador:`
 
 **Objetivo**
 
@@ -30,7 +30,7 @@
  Sistema:
  Resultado esperado:
 
-## 4 - Integração de agendas em API externas:
+` 4 - Integração de agendas em API externas:`
 
 **Objetivo**
 
