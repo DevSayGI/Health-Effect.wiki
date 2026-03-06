@@ -18,10 +18,15 @@
  **Objetivo**
 
  Notificar cuidadores associados a cada criação/alteração/cancelamento de agendamento (push/e‑mail), com preferências por usuário e rastreio de entrega.
+
  Tipo: Funcional e Não Funcional.
- Requisitos: 
- Sistema:
- Resultado esperado:
+
+ Requisitos: Notificações por aplicativo e/ou e mail quando um agendamento é criado, alterado ou
+cancelado.
+
+ Sistema: Cenário - Notificar cuidadores ao criar agendamento dado cuidadores vinculados a um idoso quando um novo agendamento é criado então todos recebem   notificação com data/hora/local e link do evento.
+
+ Resultado esperado: Todos ficam informados rapidamente sobre o que mudou.
 ***
 
 `3 - Sincronização cuidador + prestador:`
@@ -29,9 +34,13 @@
 **Objetivo**
 
  Sincronizar agendamentos com o painel de prestadores, garantindo propagação rápida de estado (confirmado/realizado/cancelado).
+
  Tipo: Funcional e Não Funcional.
+
  Requisitos:
+
  Sistema:
+
  Resultado esperado:
 
 ` 4 - Integração de agendas em API externas:`
@@ -39,9 +48,13 @@
 **Objetivo**
 
  Assinar a agenda em calendários como Google e Outlook; Integrar lembretes e eventos a agendas externas via iCalendar e webhooks (assinatura de feed + callbacks).
+
  Tipo: Funcional e Não Funcional.
+
  Requisitos: 
+
  Sistema:
+
  Resultado esperado: O administrador consegue autenticar em contas para sincronizar as agendas em contas da  Google e/ou Microsoft.
 
 ` 5 - Painel do prestador:`
@@ -49,9 +62,13 @@
 **Objetivo**
 
  Disponibilizar um painel para prestadores (clínicas/labs) visualizarem sua agenda, confirmarem atendimentos e publicarem resultados vinculados ao                   paciente.
+
  Tipo: Funcional.
+
  Requisitos: Entrega de resultados mais rápida e integrada ao cuidado familiar. 
+
  Sistema: Frontend/layout informativo + interação de resposta ao backend.
+
  Resultado esperado: Os prestadores visualizem/confirmem atendimentos e publiquem resultados.
 
 ` 6 - Segurança e privacidade (LGPD):`
@@ -59,8 +76,11 @@
 **Objetivo**
 
  Assegurar segurança e privacidade conforme LGPD.
+
  Tipo: Não funcional.
+
  Requisitos: Atributos de segurança, conformidade, confidencialidade e proteção de dados.
+
  Resultado esperado: Confiança de que os dados do idoso estão seguros e em conformidade com a lei.
  
 
