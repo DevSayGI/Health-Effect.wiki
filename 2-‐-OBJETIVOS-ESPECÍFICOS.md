@@ -42,3 +42,52 @@ cancelado.
  Resultado esperado: Melhor administração dos agendamentos, consulta e exames.
 ***
 
+` 4 - Integração de agendas em API externas:`
+
+**Objetivo**
+
+ Assinar a agenda em calendários como Google e Outlook; Integrar lembretes e eventos a agendas externas via iCalendar e webhooks (assinatura de feed + callbacks).
+
+ Tipo: Funcional e Não Funcional.
+
+ Atividade: O sistema integra via iCalendar (feed .ics) e webhooks para eventos/lembretes.  
+
+ Sistema: Integração API método GET e POST
+
+ Resultado esperado: O administrador consegue autenticar em contas para sincronizar as agendas em contas da  Google e/ou Microsoft.
+***
+
+
+` 5 - Painel do prestador:`
+
+**Objetivo**
+
+ Disponibilizar um painel para prestadores (clínicas/labs) visualizarem sua agenda, confirmarem atendimentos e publicarem resultados vinculados ao                   paciente.
+
+ Tipo: Funcional.
+
+ Atividade: Os prestadores visualizem/confirmem atendimentos e publiquem resultados.
+
+ Sistema: Frontend/layout informativo + interação de resposta ao backend.
+
+ Resultado esperado: Entrega de resultados mais rápida e integrada ao cuidado familiar. 
+***
+
+
+` 6 - Segurança e privacidade (LGPD):`
+
+**Objetivo**
+
+ Assegurar segurança e privacidade conforme LGPD.
+
+ Tipo: Não funcional.
+
+ Atividade: Atributos de segurança, conformidade, confidencialidade e proteção de dados.
+
+ Resultado esperado: Confiança de que os dados do idoso estão seguros e em conformidade com a lei.
+ 
+
+
+
+
+
