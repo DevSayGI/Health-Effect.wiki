@@ -6,7 +6,7 @@
 
  Tipo: Funcional.
 
- Requisitos: Permitir a administração de dados do paciente assim como o compartilhamento de informações cruciais.
+ Atividade: Permitir a administração de dados do paciente assim como o compartilhamento de informações cruciais.
 
  Sistema: CRUD + ativação/desativação, Frontend/layout da tela com dados pessoais, contatos de emergência e resumo clínico.
 
@@ -21,7 +21,7 @@
 
  Tipo: Funcional e Não Funcional.
 
- Requisitos: Notificações por aplicativo e/ou e mail quando um agendamento é criado, alterado ou
+ Atividade: Notificações por aplicativo e/ou e mail quando um agendamento é criado, alterado ou
 cancelado.
 
  Sistema: Cenário - Notificar cuidadores ao criar agendamento dado cuidadores vinculados a um idoso quando um novo agendamento é criado então todos recebem   notificação com data/hora/local e link do evento.
@@ -35,13 +35,11 @@ cancelado.
 
  Sincronizar agendamentos com o painel de prestadores, garantindo propagação rápida de estado (confirmado/realizado/cancelado).
 
- Tipo: Funcional e Não Funcional.
+ Tipo: Funcional e Não Funcional. 
 
- Requisitos:
+ Sistema:  Frontend/layout informativo + interação de resposta ao backend.
 
- Sistema:
-
- Resultado esperado:
+ Resultado esperado: Melhor administração dos agendamentos, consulta e exames.
 
 ` 4 - Integração de agendas em API externas:`
 
@@ -51,7 +49,7 @@ cancelado.
 
  Tipo: Funcional e Não Funcional.
 
- Requisitos: 
+ Atividade: 
 
  Sistema:
 
@@ -65,11 +63,11 @@ cancelado.
 
  Tipo: Funcional.
 
- Requisitos: Entrega de resultados mais rápida e integrada ao cuidado familiar. 
+ Atividade: Os prestadores visualizem/confirmem atendimentos e publiquem resultados.
 
  Sistema: Frontend/layout informativo + interação de resposta ao backend.
 
- Resultado esperado: Os prestadores visualizem/confirmem atendimentos e publiquem resultados.
+ Resultado esperado: Entrega de resultados mais rápida e integrada ao cuidado familiar. 
 
 ` 6 - Segurança e privacidade (LGPD):`
 
@@ -79,7 +77,7 @@ cancelado.
 
  Tipo: Não funcional.
 
- Requisitos: Atributos de segurança, conformidade, confidencialidade e proteção de dados.
+ Atividade: Atributos de segurança, conformidade, confidencialidade e proteção de dados.
 
  Resultado esperado: Confiança de que os dados do idoso estão seguros e em conformidade com a lei.
  
