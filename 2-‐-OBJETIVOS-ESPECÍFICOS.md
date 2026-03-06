@@ -8,4 +8,24 @@
  Sistema: CRUD + ativação/desativação, Frontend/layout da tela com dados pessoais, contatos de emergência e resumo clínico.
 ***
 
-2 - 
+## 2 - Notificações e lembretes:
+
+ **Objetivo**
+
+ Notificar cuidadores associados a cada criação/alteração/cancelamento de agendamento (push/e‑mail), com preferências por usuário e rastreio de entrega.
+ Tipo: Funcional e Não Funcional.
+ Requisitos: 
+ Sistema:
+***
+
+## 3 - Sincronização cuidador + prestador:
+
+**Objetivo**
+
+ Sincronizar agendamentos com o painel de prestadores, garantindo propagação rápida de estado (confirmado/realizado/cancelado).
+ Tipo: Funcional e Não Funcional.
+ Requisitos: 
+
+
+
+
