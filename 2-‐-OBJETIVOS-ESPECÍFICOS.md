@@ -40,17 +40,24 @@
  Sistema:
  Resultado esperado: O administrador consegue autenticar em contas para sincronizar as agendas em contas da  Google e/ou Microsoft.
 
-` 5 - Perfil do prestador:`
+` 5 - Painel do prestador:`
 
 **Objetivo**
 
  Disponibilizar um painel para prestadores (clínicas/labs) visualizarem sua agenda, confirmarem atendimentos e publicarem resultados vinculados ao                   paciente.
  Tipo: Funcional.
- Requisitos: Frontend/layout informativo +  
- Sistema:
+ Requisitos: Entrega de resultados mais rápida e integrada ao cuidado familiar. 
+ Sistema: Frontend/layout informativo + interação de resposta ao backend.
  Resultado esperado: Os prestadores visualizem/confirmem atendimentos e publiquem resultados.
 
+` 6 - Segurança e privacidade (LGPD):`
 
+**Objetivo**
+
+ Assegurar segurança e privacidade conforme LGPD.
+ Tipo: Não funcional.
+ Requisitos: Atributos de segurança, conformidade, confidencialidade e proteção de dados.
+ Resultado esperado: Confiança de que os dados do idoso estão seguros e em conformidade com a lei.
  
 
 
