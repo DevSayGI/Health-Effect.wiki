@@ -1,4 +1,4 @@
-rioridade Alta (P1)
+`******Prioridade Alta (P1)******`
 **RF1 — Gerenciar perfis de idosos**
 - Classificação: Funcional
 - Origem (Requisitos de Negócio 1 / Histórias de Usuário 1): "Como cuidador, quero cadastrar o idoso para centralizar e controlar informações"
@@ -34,4 +34,13 @@ Funcionalidade: Upload de exames
     E os cuidadores recebem notificação do novo documento
 ***
 
-******RF5 — Painel de serviços para clínicas/laboratórios******
+**RF5 — Painel de serviços para clínicas/laboratórios**
+- Classificação: Funcional
+- Origem (RdN 5 / HdU 5): "Como prestador, quero visualizar agendamentos e enviar resultados"
+- Descrição (ênfase no sistema): O sistema deve oferecer um front-end de gestão para prestadores, permitindo visualizar agendamentos, confirmar atendimentos e publicar resultados vinculados ao perfil do paciente. A API expõe endpoints autenticados para integração com sistemas de gestão do prestador.
+**Critério de aceitação (Gherkin):**
+Funcionalidade: Painel de prestadores
+  Cenário: Prestador confirma atendimento e publica resultado (PDF/IMAGEM);
+    Dado que existe um agendamento confirmado para um idoso
+    Quando o prestador marca atendimento como realizado e anexa resultado,
+    Então o sistema atualiza o status do agendamento e disponibiliza o resultado aos cuidadores autorizados.
