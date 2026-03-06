@@ -1,4 +1,6 @@
 _******Prioridade Alta (P1)******_
+***
+
 
 
 `**RF1 — Gerenciar perfis de idosos**`
@@ -13,10 +15,11 @@ Funcionalidade: Gerenciamento de perfis de idosos
     Quando ele submete nome, data de nascimento, contatos e resumo clínico válidos
     Então o sistema cria o perfil e retorna código 201 e o ID do perfil
     E o perfil aparece na lista de perfis do usuário1. 
+***
+
 
 `**RF2 — Agendamento e compartilhamento de consultas/exames**`
 
-***
 - Classificação: Funcional
 - Origem (RdN2): "Como familiar, quero agendar consultas e compartilhar informações com outros cuuidadores"
 - Descrição e Critério de aceitação Gherkin: -  O sistema deve permitir criar agendamentos vinculados ao perfil do idoso, notificar todos os cuidadores associados e sincronizar com o painel de serviços. A API registra eventos de agendamento; o back-end envia notificações push/e-mail; o front-end exibe calendário.
