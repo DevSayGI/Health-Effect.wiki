@@ -40,6 +40,8 @@ cancelado.
  Sistema:  Frontend/layout informativo + interação de resposta ao backend.
 
  Resultado esperado: Melhor administração dos agendamentos, consulta e exames.
+***
+
 
 ` 4 - Integração de agendas em API externas:`
 
@@ -54,6 +56,8 @@ cancelado.
  Sistema:
 
  Resultado esperado: O administrador consegue autenticar em contas para sincronizar as agendas em contas da  Google e/ou Microsoft.
+***
+
 
 ` 5 - Painel do prestador:`
 
@@ -68,6 +72,8 @@ cancelado.
  Sistema: Frontend/layout informativo + interação de resposta ao backend.
 
  Resultado esperado: Entrega de resultados mais rápida e integrada ao cuidado familiar. 
+***
+
 
 ` 6 - Segurança e privacidade (LGPD):`
 
