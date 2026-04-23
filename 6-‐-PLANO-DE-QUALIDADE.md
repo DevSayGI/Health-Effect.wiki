@@ -32,9 +32,45 @@ DEFINIÇÃO DE METAS QUANTITATIVAS OU CRITÉRIOS MENSURÁVEIS:
 
 <img width="773" height="388" alt="image" src="https://github.com/user-attachments/assets/ddf706d4-6949-46d0-a18a-3ed136b85b6f" />
 
-` `METODOLOGIA PARA VALIDAÇÃO DO ÍNDICE OBTIDO``
+### ``METODOLOGIA PARA VALIDAÇÃO DO ÍNDICE OBTIDO``
 
+A validação da qualidade será realizada por meio de:
 
+* Testes funcionais baseados em casos de uso
+* Avaliação de usabilidade com usuários simulados
+* Testes manuais de segurança e autenticação
+* Análise de desempenho por observação do tempo de resposta
+* Revisão de código e uso de métricas de qualidade
+* Testes em diferentes navegadores e dispositivos
 
+Os resultados de cada métrica serão comparados com as metas definidas, permitindo a avaliação do nível de qualidade atingido pelo sistema.
 
+DESCRIÇÃO DAS MÉTRICAS UTILIZADAS:
+
+* Taxa de sucesso funcional: percentual de funcionalidades executadas corretamente
+* Tempo médio de execução de tarefas: medido manualmente
+* Tempo de resposta: observado em operações comuns
+* Número de falhas encontradas: durante os testes
+* Cobertura de autenticação: proporção de rotas protegidas
+* Complexidade do código: análise qualitativa do código-fonte
+
+FERRAMENTAS DE PROCEDIMENTOS DE MEDIÇÃO:
+
+Ferramentas e procedimentos viáveis no projeto acadêmico:
+
+* Testes manuais de funcionalidade
+* Testes exploratórios de usabilidade
+* Análise visual da interface
+* Revisão de código em ambiente de desenvolvimento
+* Testes em navegadores distintos
+
+### `MÉTODOS RECOMENDÁVEIS, PORÉM NÇAO VIÁVEIS NO NO PROJETO ACADÊMICO`
+
+Em um cenário profissional, outros métodos poderiam ser aplicados, embora não sejam viáveis no contexto da disciplina:
+
+* Testes automatizados de carga e estresse
+* Ferramentas profissionais de análise estática de código (ex.: SonarQube)
+* Testes de segurança avançados (pentest)
+* Avaliação de usabilidade com usuários reais do público-alvo
+* Monitoramento contínuo de desempenho em produção
 
