@@ -64,7 +64,7 @@ Ferramentas e procedimentos viáveis no projeto acadêmico:
 * Revisão de código em ambiente de desenvolvimento
 * Testes em navegadores distintos
 
-### `MÉTODOS RECOMENDÁVEIS, PORÉM NÇAO VIÁVEIS NO NO PROJETO ACADÊMICO`
+### `MÉTODOS RECOMENDÁVEIS, PORÉM NÃO VIÁVEIS NO PROJETO ACADÊMICO`
 
 Em um cenário profissional, outros métodos poderiam ser aplicados, embora não sejam viáveis no contexto da disciplina:
 
