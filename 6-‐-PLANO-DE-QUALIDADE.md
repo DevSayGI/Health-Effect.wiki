@@ -32,6 +32,8 @@ DEFINIÇÃO DE METAS QUANTITATIVAS OU CRITÉRIOS MENSURÁVEIS:
 
 <img width="773" height="388" alt="image" src="https://github.com/user-attachments/assets/ddf706d4-6949-46d0-a18a-3ed136b85b6f" />
 
+` `METODOLOGIA PARA VALIDAÇÃO DO ÍNDICE OBTIDO``
+
 
 
 
