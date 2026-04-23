@@ -28,7 +28,10 @@ Como se trata de um sistema com evolução contínua, é importante que o códig
 7. Portabilidade:
 O sistema deve funcionar corretamente em diferentes navegadores e dispositivos, garantindo acesso tanto em computadores quanto em dispositivos móveis.
 
-DEFINIÇÃO DE METAS QUANTITATIVAS OU CRITÉRIOS MENSURÁVEIS
+DEFINIÇÃO DE METAS QUANTITATIVAS OU CRITÉRIOS MENSURÁVEIS:
+
+<img width="773" height="388" alt="image" src="https://github.com/user-attachments/assets/ddf706d4-6949-46d0-a18a-3ed136b85b6f" />
+
 
 
 
