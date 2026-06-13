@@ -1,14 +1,16 @@
-4 – HISTÓRIAS DE USUÁRIO
+
 
 As histórias de usuário descrevem as funcionalidades do sistema Health Effect a partir da perspectiva dos usuários finais. Elas permitem compreender as necessidades dos usuários e orientam o desenvolvimento das funcionalidades da aplicação.
 
-HU1 – Cadastro de Usuário
+***
+
+**HU1 – Cadastro de Usuário**
 
 Como usuário
 Eu quero criar uma conta no sistema
 Para poder acessar os recursos da plataforma.
 
-Critérios de Aceitação
+**Critérios de Aceitação**
 
 * O usuário deve informar nome, e-mail e senha.
 * O sistema deve validar se o e-mail já está cadastrado.
@@ -17,13 +19,13 @@ Critérios de Aceitação
 
 ⸻
 
-HU2 – Login no Sistema
+**HU2 – Login no Sistema**
 
 Como usuário
 Eu quero fazer login na plataforma
 Para acessar minha conta e meus dados.
 
-Critérios de Aceitação
+**Critérios de Aceitação**
 
 * O usuário deve informar e-mail e senha válidos.
 * O sistema deve autenticar as credenciais informadas.
@@ -32,13 +34,13 @@ Critérios de Aceitação
 
 ⸻
 
-HU3 – Visualizar Informações sobre Saúde
+**HU3 – Visualizar Informações sobre Saúde**
 
 Como usuário
 Eu quero visualizar informações relacionadas à saúde e bem-estar
 Para melhorar meus hábitos e qualidade de vida.
 
-Critérios de Aceitação
+**Critérios de Aceitação**
 
 * O sistema deve disponibilizar conteúdos informativos.
 * As informações devem estar organizadas de forma clara.
@@ -46,13 +48,13 @@ Critérios de Aceitação
 
 ⸻
 
-HU4 – Registrar Dados de Saúde
+**HU4 – Registrar Dados de Saúde**
 
 Como usuário
 Eu quero registrar informações sobre minha saúde (peso, exercícios e alimentação)
 Para acompanhar minha evolução ao longo do tempo.
 
-Critérios de Aceitação
+**Critérios de Aceitação**
 
 * O usuário deve conseguir cadastrar novos registros.
 * Os dados devem ser armazenados corretamente.
@@ -61,13 +63,13 @@ Critérios de Aceitação
 
 ⸻
 
-HU5 – Visualizar Histórico de Dados
+**HU5 – Visualizar Histórico de Dados**
 
 Como usuário
 Eu quero visualizar o histórico dos meus dados registrados
 Para acompanhar meu progresso.
 
-Critérios de Aceitação
+**Critérios de Aceitação**
 
 * O sistema deve listar os registros realizados.
 * O histórico deve ser organizado cronologicamente.
@@ -75,13 +77,13 @@ Critérios de Aceitação
 
 ⸻
 
-HU6 – Receber Recomendações
+**HU6 – Receber Recomendações**
 
 Como usuário
 Eu quero receber recomendações de hábitos saudáveis
 Para melhorar minha saúde e bem-estar.
 
-Critérios de Aceitação
+**Critérios de Aceitação**
 
 * O sistema deve apresentar recomendações relacionadas aos dados registrados.
 * As recomendações devem ser exibidas de forma clara e objetiva.
@@ -89,13 +91,13 @@ Critérios de Aceitação
 
 ⸻
 
-HU7 – Editar Informações do Perfil
+**HU7 – Editar Informações do Perfil**
 
 Como usuário
 Eu quero editar minhas informações pessoais
 Para manter meus dados atualizados.
 
-Critérios de Aceitação
+**Critérios de Aceitação**
 
 * O usuário deve conseguir alterar seus dados pessoais.
 * O sistema deve validar as informações inseridas.
@@ -103,13 +105,13 @@ Critérios de Aceitação
 
 ⸻
 
-HU8 – Excluir Conta
+**HU8 – Excluir Conta**
 
 Como usuário
 Eu quero excluir minha conta
 Para remover meus dados da plataforma quando desejar.
 
-Critérios de Aceitação
+**Critérios de Aceitação**
 
 * O sistema deve solicitar confirmação da exclusão.
 * Os dados do usuário devem ser removidos do sistema.
