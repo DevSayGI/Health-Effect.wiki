@@ -2,7 +2,7 @@
 
 ## Endpoint
 
-**GET /produtos/{id}**
+**GET /produtos/{id} **
 
 ## Descrição
 
