@@ -51,5 +51,5 @@ Então o sistema deve apresentar a mensagem
     Element Text Should Be    ${MENSAGEM}    ${mensagem}
 
 E fecha o navegador
-    Close Browser.
+    Close Browser
 
