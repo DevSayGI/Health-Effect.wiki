@@ -1,6 +1,6 @@
 # Relatório de Execução de Testes — Interface de Carrinho de Compras
 
-## Interface testada
+##  Interface testada
 
 Tela de Carrinho de Compras — `http://localhost:3000/carrinho`
 
