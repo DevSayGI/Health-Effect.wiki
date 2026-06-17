@@ -1,4 +1,4 @@
-*** Settings ***
+*** Settings  ***
 Library    SeleniumLibrary
 
 Suite Setup       Dado que o usuário acessa a tela de login
